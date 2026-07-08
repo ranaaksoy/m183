@@ -7,6 +7,8 @@ Dokumentation der durchgeführten Übungen zu SQL Injection, XSS, CSRF, Broken A
 - WebGoat lief als Docker-Container auf einer AWS EC2-Instanz, erreichbar über Port `8080`.
 - Zugriff über `http://<EC2-IP>:8080/WebGoat`.
 
+![alt text](<Bildschirmfoto 2026-07-07 um 14.07.41.png>)
+
 ---
 
 ## A3 – Injection: SQL Injection
