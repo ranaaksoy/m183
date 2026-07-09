@@ -1,11 +1,5 @@
 # KN03: Verschlüsselung & Kryptographie – Abgabe
 
-**Name:** _[hier eintragen]_
-**EC2-IP:** `44.193.210.20` (Aufgaben A, C, D, E) / `172.31.12.20` (interne IP)
-**Datum:** 09.07.2026
-
----
-
 ## A) Brute-Force-Angriff auf ein Web-Login
 
 Für diese Aufgabe wurde eine bewusst verwundbare Login-App auf meiner EC2-Instanz erstellt. Die App läuft in einem Docker-Container und ist über Port `80` im Browser erreichbar.
