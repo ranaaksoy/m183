@@ -1,4 +1,4 @@
-# KN03: Verschlüsselung & Kryptographie – Abgabe
+# KN04: Verschlüsselung & Kryptographie – Abgabe
 
 ## A) Brute-Force-Angriff auf ein Web-Login
 
